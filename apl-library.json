@@ -1,0 +1,20 @@
+{
+  "name": "dlisio",
+  "package": "dlisio",
+  "version": "1.0.0",
+  "title": "مكتبة dlisio — مكتبة dlisio للغة APL للغة APL",
+  "description": "مكتبة dlisio للغة APL. كلمات عربية للغة APL تلف حزمة dlisio.",
+  "entry": "dlisio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dlisio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dlisio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dlisio"
+}
