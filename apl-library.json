@@ -3,7 +3,7 @@
  "package": "dlisio",
  "version": "1.0.0",
  "title": "مكتبة dlisio للغة APL",
- "description": "مكتبة dlisio للغة APL. كلمات عربية للغة APL تلف حزمة dlisio.",
+ "description": "قراءة سجلات آبار النفط DLIS وLIS79 بأسماء عربية: المحاور والمعاملات.",
  "entry": "dlisio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
